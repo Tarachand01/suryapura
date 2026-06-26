@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सूर्यपुरा — Mobile View</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Noto Sans Devanagari', sans-serif; background: #E8E4DC; padding: 40px 20px; display: flex; justify-content: center; }
+
+    .label { text-align: center; font-size: 11px; color: #888; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 18px; font-family: sans-serif; }
+    .frame { width: 300px; background: #1a1a1a; border-radius: 40px; padding: 12px; box-shadow: 0 0 0 1.5px #333, 0 12px 40px rgba(0,0,0,0.22); }
+    .screen { background: #FAF6EE; border-radius: 30px; overflow: hidden; }
+    .notch { background: #0E2538; height: 30px; display: flex; align-items: center; justify-content: center; }
+    .notch-pill { width: 80px; height: 14px; background: #111; border-radius: 10px; }
+
+    /* Inner page styles */
+    nav.mn { background: #0E2538; padding: 9px 16px; display: flex; align-items: center; justify-content: space-between; }
+    .mn-logo { color: #F5D88A; font-size: 11px; font-weight: 700; }
+    .mn-icon { color: rgba(255,255,255,0.7); font-size: 17px; }
+
+    .hero { background: linear-gradient(160deg, #1A3E5C 0%, #0E2538 55%, #2E6B3A 100%); padding: 18px 18px 16px; }
+    .hero-ey { color: rgba(245,216,138,0.8); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 5px; }
+    .hero-h { font-family: 'Noto Serif Devanagari', serif; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.3; margin-bottom: 7px; }
+    .hero-h span { color: #F5D88A; }
+    .hero-sub { color: rgba(255,255,255,0.62); font-size: 9.5px; line-height: 1.55; margin-bottom: 13px; }
+    .hero-btn { display: inline-block; background: #C6862A; color: #fff; font-size: 10.5px; font-weight: 700; padding: 7px 18px; border-radius: 7px; margin-bottom: 14px; }
+    .hero-stats { display: flex; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 11px; }
+    .hs { flex: 1; text-align: center; }
+    .hs-n { color: #F5D88A; font-size: 13px; font-weight: 700; }
+    .hs-l { color: rgba(255,255,255,0.48); font-size: 7.5px; margin-top: 1px; }
+    .hs + .hs { border-left: 1px solid rgba(255,255,255,0.1); }
+
+    .leader { background: #fff; padding: 11px 16px; display: flex; align-items: center; gap: 11px; border-bottom: 1px solid rgba(198,134,42,0.14); }
+    .l-av { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, #C6862A, #2E6B3A); display: flex; align-items: center; justify-content: center; font-size: 17px; border: 2px solid #F5D88A; flex-shrink: 0; }
+    .l-name { font-size: 11.5px; font-weight: 700; color: #1A3E5C; }
+    .l-role { font-size: 8.5px; color: #C6862A; font-weight: 700; margin-top: 2px; }
+    .l-badge { margin-left: auto; background: #EAF4EC; color: #2E6B3A; font-size: 8px; padding: 3px 8px; border-radius: 20px; font-weight: 700; flex-shrink: 0; }
+
+    .sec { padding: 13px 16px; }
+    .sec-title { font-size: 11.5px; font-weight: 700; color: #1A3E5C; margin-bottom: 11px; font-family: 'Noto Serif Devanagari', serif; }
+    .cards2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .mcard { background: #fff; border: 1px solid rgba(198,134,42,0.18); border-radius: 10px; padding: 11px; }
+    .mcard-icon { font-size: 16px; margin-bottom: 4px; }
+    .mcard-val { font-size: 15px; font-weight: 700; color: #1A3E5C; }
+    .mcard-lbl { font-size: 8px; color: #888; margin-top: 1px; }
+    .mcard-sub { font-size: 8px; color: #2E6B3A; font-weight: 500; margin-top: 2px; }
+
+    .progs { padding: 0 16px 13px; }
+    .pi { background: #fff; border: 1px solid rgba(198,134,42,0.14); border-radius: 9px; padding: 11px; margin-bottom: 8px; }
+    .pi-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .pi-nm { font-size: 9.5px; font-weight: 500; color: #1a1a14; }
+    .pi-pct { font-size: 9.5px; font-weight: 700; color: #C6862A; }
+    .pi-bar { background: #f0ece0; border-radius: 4px; height: 5px; overflow: hidden; }
+    .pi-fill { height: 100%; border-radius: 4px; }
+
+    .svcs { display: grid; grid-template-columns: repeat(4,1fr); gap: 6px; padding: 0 16px 14px; }
+    .svc { background: #fff; border: 1px solid rgba(198,134,42,0.14); border-radius: 9px; padding: 9px 4px; text-align: center; }
+    .svc-ic { font-size: 17px; }
+    .svc-lbl { font-size: 7.5px; color: #555; margin-top: 3px; line-height: 1.3; }
+
+    .btmnav { background: #fff; border-top: 1px solid rgba(198,134,42,0.18); display: flex; padding: 8px 0 5px; }
+    .bn { flex: 1; text-align: center; }
+    .bn-ic { font-size: 15px; }
+    .bn-lbl { font-size: 7.5px; color: #999; margin-top: 2px; }
+    .bn.active .bn-lbl { color: #C6862A; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="label">📱 Mobile View — Suryapura Portal</div>
+    <div class="frame">
+      <div class="screen">
+        <div class="notch"><div class="notch-pill"></div></div>
+
+        <nav class="mn">
+          <div class="mn-logo">🌾 सूर्यपुरा</div>
+          <div class="mn-icon">☰</div>
+        </nav>
+
+        <div class="hero">
+          <div class="hero-ey">ग्राम पंचायत · राजस्थान</div>
+          <h1 class="hero-h">एक गाँव,<br><span>एक नई सुबह।</span></h1>
+          <p class="hero-sub">डिजिटल पहचान और किसान सशक्तिकरण की यात्रा।</p>
+          <div class="hero-btn">विकास का हिस्सा बनें →</div>
+          <div class="hero-stats">
+            <div class="hs"><div class="hs-n">4,200+</div><div class="hs-l">नागरिक</div></div>
+            <div class="hs"><div class="hs-n">18</div><div class="hs-l">योजनाएं</div></div>
+            <div class="hs"><div class="hs-n">84%</div><div class="hs-l">प्रगति</div></div>
+          </div>
+        </div>
+
+        <div class="leader">
+          <div class="l-av">🧑‍🌾</div>
+          <div><div class="l-name">सरपंच रामकिशन यादव</div><div class="l-role">ग्राम विकास दूत</div></div>
+          <div class="l-badge">✦ दूत</div>
+        </div>
+
+        <div class="sec">
+          <div class="sec-title">विकास की झलक</div>
+          <div class="cards2">
+            <div class="mcard"><div class="mcard-icon">🌾</div><div class="mcard-val">1,140</div><div class="mcard-lbl">किसान पंजीकृत</div><div class="mcard-sub">↑ 12% वृद्धि</div></div>
+            <div class="mcard"><div class="mcard-icon">🛣️</div><div class="mcard-val">14 km</div><div class="mcard-lbl">सड़क पूर्ण</div><div class="mcard-sub">PM ग्राम सड़क</div></div>
+            <div class="mcard"><div class="mcard-icon">📚</div><div class="mcard-val">920</div><div class="mcard-lbl">छात्र</div><div class="mcard-sub">3 विद्यालय</div></div>
+            <div class="mcard"><div class="mcard-icon">🪪</div><div class="mcard-val">98%</div><div class="mcard-lbl">डिजिटल ID</div><div class="mcard-sub">आधार+eKYC</div></div>
+          </div>
+        </div>
+
+        <div class="progs">
+          <div class="pi"><div class="pi-top"><span class="pi-nm">💧 जल जीवन मिशन</span><span class="pi-pct">89%</span></div><div class="pi-bar"><div class="pi-fill" style="width:89%;background:#4E9A5E;"></div></div></div>
+          <div class="pi"><div class="pi-top"><span class="pi-nm">🏗️ सामुदायिक भवन</span><span class="pi-pct">72%</span></div><div class="pi-bar"><div class="pi-fill" style="width:72%;background:#C6862A;"></div></div></div>
+          <div class="pi"><div class="pi-top"><span class="pi-nm">📡 ग्राम WiFi BharatNet</span><span class="pi-pct">100%</span></div><div class="pi-bar"><div class="pi-fill" style="width:100%;background:#2E6B3A;"></div></div></div>
+        </div>
+
+        <div style="padding:0 16px 5px;font-size:11px;font-weight:700;color:#1A3E5C;font-family:'Noto Serif Devanagari',serif;">पंचायत सेवाएं</div>
+        <div class="svcs">
+          <div class="svc"><div class="svc-ic">📄</div><div class="svc-lbl">प्रमाण पत्र</div></div>
+          <div class="svc"><div class="svc-ic">📝</div><div class="svc-lbl">शिकायत</div></div>
+          <div class="svc"><div class="svc-ic">💰</div><div class="svc-lbl">योजना</div></div>
+          <div class="svc"><div class="svc-ic">🗺️</div><div class="svc-lbl">भूमि रिकॉर्ड</div></div>
+        </div>
+
+        <div class="btmnav">
+          <div class="bn active"><div class="bn-ic">🏠</div><div class="bn-lbl" style="color:#C6862A;font-weight:700;">होम</div></div>
+          <div class="bn"><div class="bn-ic">🌾</div><div class="bn-lbl">किसान</div></div>
+          <div class="bn"><div class="bn-ic">📋</div><div class="bn-lbl">सेवाएं</div></div>
+          <div class="bn"><div class="bn-ic">👤</div><div class="bn-lbl">प्रोफाइल</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

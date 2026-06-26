@@ -1,0 +1,230 @@
+/* ===========================
+   सूर्यपुरा ग्राम विकास पोर्टल
+   style.css
+   =========================== */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --gold: #C6862A;
+  --gold-lt: #F5D88A;
+  --gold-pale: #FDF4E0;
+  --green: #2E6B3A;
+  --green-lt: #4E9A5E;
+  --green-pale: #EAF4EC;
+  --sky: #1A3E5C;
+  --navy: #0E2538;
+  --cream: #FAF6EE;
+  --border: rgba(198,134,42,0.22);
+  --text: #1a1a14;
+  --muted: #666;
+}
+
+body { font-family: 'Noto Sans Devanagari', sans-serif; background: var(--cream); color: var(--text); }
+
+/* NAV */
+.sp-nav {
+  background: var(--navy);
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.sp-logo { color: var(--gold-lt); font-size: 14px; font-weight: 700; }
+.sp-nav-links { display: flex; gap: 20px; }
+.sp-nav-links a { color: rgba(255,255,255,0.75); font-size: 12px; text-decoration: none; transition: color 0.2s; }
+.sp-nav-links a:hover { color: var(--gold-lt); }
+.sp-hamburger { display: none; color: #fff; font-size: 20px; cursor: pointer; }
+
+/* HERO */
+.sp-hero {
+  background: linear-gradient(160deg, #1A3E5C 0%, #0E2538 55%, #2E6B3A 100%);
+  padding: 48px 32px 40px;
+  position: relative;
+  overflow: hidden;
+  min-height: 340px;
+}
+.sp-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 80% 20%, rgba(198,134,42,0.18) 0%, transparent 55%),
+    radial-gradient(circle at 10% 80%, rgba(46,107,58,0.25) 0%, transparent 50%);
+}
+.sp-hero-content { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+.sp-hero-eyebrow { color: rgba(245,216,138,0.85); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+.sp-hero-title { font-family: 'Noto Serif Devanagari', serif; color: #fff; font-size: 34px; font-weight: 700; line-height: 1.25; margin-bottom: 14px; }
+.sp-hero-title span { color: var(--gold-lt); }
+.sp-hero-subtitle { color: rgba(255,255,255,0.72); font-size: 14px; line-height: 1.7; margin-bottom: 24px; max-width: 460px; }
+.sp-hero-cta {
+  display: inline-block;
+  background: var(--gold);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.sp-hero-cta:hover { background: #B5741F; }
+.sp-hero-badge {
+  position: absolute;
+  right: 32px;
+  top: 40px;
+  background: rgba(255,255,255,0.09);
+  border: 1px solid rgba(198,134,42,0.4);
+  border-radius: 60px;
+  padding: 12px 20px;
+  text-align: center;
+}
+.sp-hero-badge-num { color: var(--gold-lt); font-size: 28px; font-weight: 700; display: block; line-height: 1; }
+.sp-hero-badge-label { color: rgba(255,255,255,0.6); font-size: 10px; display: block; margin-top: 4px; }
+.sp-hero-stats {
+  display: flex;
+  margin-top: 32px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 22px;
+}
+.sp-hstat { flex: 1; text-align: center; }
+.sp-hstat-n { color: var(--gold-lt); font-size: 20px; font-weight: 700; }
+.sp-hstat-l { color: rgba(255,255,255,0.5); font-size: 10px; margin-top: 3px; }
+.sp-hstat + .sp-hstat { border-left: 1px solid rgba(255,255,255,0.1); }
+
+/* LEADER */
+.sp-leader {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.sp-leader-avatar {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--green));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+  border: 3px solid var(--gold-lt);
+}
+.sp-leader-info { flex: 1; }
+.sp-leader-name { font-family: 'Noto Serif Devanagari', serif; font-size: 18px; font-weight: 700; color: var(--sky); }
+.sp-leader-title { font-size: 12px; color: var(--gold); font-weight: 700; letter-spacing: 0.04em; margin-top: 3px; }
+.sp-leader-quote { font-size: 13px; color: #555; font-style: italic; margin-top: 6px; line-height: 1.55; }
+.sp-leader-ribbon {
+  background: var(--green-pale);
+  border: 1px solid rgba(46,107,58,0.2);
+  border-radius: 20px;
+  padding: 5px 16px;
+  font-size: 11px;
+  color: var(--green);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* SECTIONS */
+.sp-section { padding: 28px 28px; max-width: 860px; margin: 0 auto; }
+.sp-section-title {
+  font-family: 'Noto Serif Devanagari', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--sky);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sp-section-title::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+.sp-divider { height: 1px; background: var(--border); margin: 0 28px; }
+
+/* GRID + CARDS */
+.sp-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sp-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px 16px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.sp-card:hover { transform: translateY(-2px); box-shadow: 0 4px 18px rgba(198,134,42,0.1); }
+.sp-card-icon { font-size: 22px; margin-bottom: 10px; }
+.sp-card-label { font-size: 11px; color: #999; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+.sp-card-val { font-size: 22px; font-weight: 700; color: var(--sky); }
+.sp-card-sub { font-size: 12px; color: var(--green); font-weight: 500; margin-top: 4px; }
+.sp-card-desc { font-size: 12px; color: #666; margin-top: 8px; line-height: 1.55; }
+
+/* SERVICE CARDS */
+.sp-card-svc { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.sp-svc-icon { font-size: 26px; }
+.sp-svc-name { font-size: 14px; font-weight: 500; color: var(--text); }
+.sp-svc-sub { font-size: 11px; color: #999; margin-top: 3px; }
+
+/* PROGRESS */
+.sp-progress-list { display: flex; flex-direction: column; gap: 16px; }
+.sp-prog-item {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+.sp-prog-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.sp-prog-name { font-size: 14px; font-weight: 500; }
+.sp-prog-pct { font-size: 13px; font-weight: 700; color: var(--gold); }
+.sp-prog-bar { background: #f0ece0; border-radius: 6px; height: 8px; overflow: hidden; }
+.sp-prog-fill { height: 100%; border-radius: 6px; transition: width 0.8s ease; }
+.sp-prog-meta { font-size: 11px; color: #999; margin-top: 8px; }
+
+/* ANNOUNCEMENTS */
+.sp-announce {
+  background: var(--navy);
+  border-radius: 14px;
+  padding: 20px 24px;
+  margin: 0 28px 28px;
+  max-width: 804px;
+}
+.sp-ann-head { color: var(--gold-lt); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 12px; }
+.sp-ann-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255,255,255,0.07);
+}
+.sp-ann-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); margin-top: 6px; flex-shrink: 0; }
+.sp-ann-text { font-size: 13px; color: rgba(255,255,255,0.82); line-height: 1.6; }
+.sp-ann-date { font-size: 10px; color: rgba(255,255,255,0.4); margin-top: 3px; }
+
+/* FOOTER */
+.sp-footer {
+  background: var(--navy);
+  padding: 28px 24px;
+  text-align: center;
+}
+.sp-footer-logo { font-family: 'Noto Serif Devanagari', serif; color: var(--gold-lt); font-size: 16px; font-weight: 700; }
+.sp-footer-sub { color: rgba(255,255,255,0.45); font-size: 11px; margin-top: 5px; }
+.sp-footer-links { display: flex; justify-content: center; gap: 22px; margin-top: 14px; }
+.sp-footer-links a { color: rgba(255,255,255,0.5); font-size: 11px; text-decoration: none; }
+.sp-footer-links a:hover { color: var(--gold-lt); }
+.sp-footer-copy { color: rgba(255,255,255,0.22); font-size: 10px; margin-top: 12px; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+  .sp-nav-links { display: none; flex-direction: column; position: absolute; top: 48px; left: 0; right: 0; background: var(--navy); padding: 12px 20px; gap: 12px; z-index: 200; }
+  .sp-nav-links.open { display: flex; }
+  .sp-hamburger { display: block; }
+  .sp-hero { padding: 28px 18px 28px; }
+  .sp-hero-title { font-size: 22px; }
+  .sp-hero-badge { position: static; display: inline-flex; gap: 8px; align-items: center; margin-top: 16px; border-radius: 8px; }
+  .sp-hero-badge-num { font-size: 20px; }
+  .sp-leader { padding: 14px 18px; flex-wrap: wrap; }
+  .sp-leader-ribbon { width: 100%; text-align: center; }
+  .sp-section { padding: 20px 16px; }
+  .sp-announce { margin: 0 16px 20px; }
+  .sp-grid2 { grid-template-columns: 1fr; }
+  .sp-divider { margin: 0 16px; }
+}

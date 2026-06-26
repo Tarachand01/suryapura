@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>सूर्यपुरा ग्राम विकास पोर्टल</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;700&family=Noto+Serif+Devanagari:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="sp-nav">
+    <div class="sp-logo">🌾 सूर्यपुरा ग्राम विकास पोर्टल</div>
+    <div class="sp-nav-links">
+      <a href="#">पंचायत</a>
+      <a href="#">किसान</a>
+      <a href="#">शिक्षा</a>
+      <a href="#">संपर्क</a>
+    </div>
+    <div class="sp-hamburger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="sp-hero">
+    <div class="sp-hero-bg"></div>
+    <div class="sp-hero-content">
+      <div class="sp-hero-eyebrow">राजस्थान राज्य · ग्राम पंचायत — सूर्यपुरा</div>
+      <h1 class="sp-hero-title">एक गाँव, एक सपना,<br><span>एक नई सुबह।</span></h1>
+      <p class="sp-hero-subtitle">डिजिटल पहचान, किसान सशक्तिकरण, और समग्र ग्रामीण विकास के लिए सूर्यपुरा की यात्रा — जहाँ हर नागरिक की आवाज़ मायने रखती है।</p>
+      <a href="#services" class="sp-hero-cta">→ विकास का हिस्सा बनें</a>
+      <div class="sp-hero-badge">
+        <span class="sp-hero-badge-num">84%</span>
+        <span class="sp-hero-badge-label">विकास<br>प्रगति</span>
+      </div>
+      <div class="sp-hero-stats">
+        <div class="sp-hstat"><div class="sp-hstat-n">4,200+</div><div class="sp-hstat-l">नागरिक</div></div>
+        <div class="sp-hstat"><div class="sp-hstat-n">18</div><div class="sp-hstat-l">परियोजनाएं</div></div>
+        <div class="sp-hstat"><div class="sp-hstat-n">₹2.4Cr</div><div class="sp-hstat-l">बजट 2024</div></div>
+        <div class="sp-hstat"><div class="sp-hstat-n">97%</div><div class="sp-hstat-l">डिजिटल</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEADER -->
+  <div class="sp-leader">
+    <div class="sp-leader-avatar">🧑‍🌾</div>
+    <div class="sp-leader-info">
+      <div class="sp-leader-name">सरपंच रामकिशन यादव</div>
+      <div class="sp-leader-title">ग्राम विकास दूत · सूर्यपुरा</div>
+      <div class="sp-leader-quote">"हमारे गाँव की मिट्टी में सोना है — बस सही दिशा चाहिए।"</div>
+    </div>
+    <div class="sp-leader-ribbon">✦ विकास दूत</div>
+  </div>
+
+  <!-- STATS GRID -->
+  <section class="sp-section">
+    <div class="sp-section-title">विकास की झलक</div>
+    <div class="sp-grid2">
+      <div class="sp-card">
+        <div class="sp-card-icon">🌾</div>
+        <div class="sp-card-label">किसान</div>
+        <div class="sp-card-val">1,140</div>
+        <div class="sp-card-sub">↑ 12% इस वर्ष</div>
+        <div class="sp-card-desc">पीएम किसान, फसल बीमा, और MSP पंजीकृत।</div>
+      </div>
+      <div class="sp-card">
+        <div class="sp-card-icon">📚</div>
+        <div class="sp-card-label">विद्यालय</div>
+        <div class="sp-card-val">3</div>
+        <div class="sp-card-sub">920 छात्र नामांकित</div>
+        <div class="sp-card-desc">नई डिजिटल लैब और मध्याह्न भोजन योजना सक्रिय।</div>
+      </div>
+      <div class="sp-card">
+        <div class="sp-card-icon">🛣️</div>
+        <div class="sp-card-label">सड़क निर्माण</div>
+        <div class="sp-card-val">14 km</div>
+        <div class="sp-card-sub">पक्की सड़क 2024</div>
+        <div class="sp-card-desc">PM Gram Sadak Yojana के तहत पूर्ण।</div>
+      </div>
+      <div class="sp-card">
+        <div class="sp-card-icon">🪪</div>
+        <div class="sp-card-label">डिजिटल पहचान</div>
+        <div class="sp-card-val">98%</div>
+        <div class="sp-card-sub">आधार + eKYC</div>
+        <div class="sp-card-desc">DigiLocker, Jan Dhan — हर घर जुड़ा।</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sp-divider"></div>
+
+  <!-- PROGRESS -->
+  <section class="sp-section">
+    <div class="sp-section-title">चल रही परियोजनाएं</div>
+    <div class="sp-progress-list">
+      <div class="sp-prog-item">
+        <div class="sp-prog-top"><span class="sp-prog-name">🏗️ सामुदायिक भवन निर्माण</span><span class="sp-prog-pct">72%</span></div>
+        <div class="sp-prog-bar"><div class="sp-prog-fill" style="width:72%;background:#C6862A;"></div></div>
+        <div class="sp-prog-meta">₹38 लाख · मार्च 2025 तक पूर्ण लक्ष्य</div>
+      </div>
+      <div class="sp-prog-item">
+        <div class="sp-prog-top"><span class="sp-prog-name">💧 जल जीवन मिशन — पाइपलाइन</span><span class="sp-prog-pct">89%</span></div>
+        <div class="sp-prog-bar"><div class="sp-prog-fill" style="width:89%;background:#4E9A5E;"></div></div>
+        <div class="sp-prog-meta">₹62 लाख · 420 घर लाभान्वित</div>
+      </div>
+      <div class="sp-prog-item">
+        <div class="sp-prog-top"><span class="sp-prog-name">☀️ सौर ऊर्जा ग्रिड — फेज़ 2</span><span class="sp-prog-pct">45%</span></div>
+        <div class="sp-prog-bar"><div class="sp-prog-fill" style="width:45%;background:#E6972A;"></div></div>
+        <div class="sp-prog-meta">₹1.1 Cr · दिसम्बर 2025 लक्ष्य</div>
+      </div>
+      <div class="sp-prog-item">
+        <div class="sp-prog-top"><span class="sp-prog-name">📡 ग्राम WiFi — BharatNet</span><span class="sp-prog-pct">100%</span></div>
+        <div class="sp-prog-bar"><div class="sp-prog-fill" style="width:100%;background:#2E6B3A;"></div></div>
+        <div class="sp-prog-meta">✓ पूर्ण — सभी 14 वार्डों में सक्रिय</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNOUNCEMENTS -->
+  <div class="sp-announce">
+    <div class="sp-ann-head">📢 ताज़ा सूचनाएं</div>
+    <div class="sp-ann-item">
+      <div class="sp-ann-dot"></div>
+      <div>
+        <div class="sp-ann-text">खरीफ फसल 2024 के लिए MSP पंजीकरण शुरू — किसान भाई आज ही करें ऑनलाइन आवेदन।</div>
+        <div class="sp-ann-date">22 जून 2024</div>
+      </div>
+    </div>
+    <div class="sp-ann-item">
+      <div class="sp-ann-dot"></div>
+      <div>
+        <div class="sp-ann-text">ग्राम सभा बैठक — 30 जून, सुबह 10 बजे, पंचायत भवन। सभी नागरिक आमंत्रित।</div>
+        <div class="sp-ann-date">20 जून 2024</div>
+      </div>
+    </div>
+    <div class="sp-ann-item">
+      <div class="sp-ann-dot"></div>
+      <div>
+        <div class="sp-ann-text">आयुष्मान भारत कार्ड — नि:शुल्क बनवाएं, स्वास्थ्य केंद्र में कैंप 28 जून को।</div>
+        <div class="sp-ann-date">18 जून 2024</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="sp-section" id="services">
+    <div class="sp-section-title">पंचायत सेवाएं</div>
+    <div class="sp-grid2">
+      <div class="sp-card sp-card-svc"><span class="sp-svc-icon">📄</span><div><div class="sp-svc-name">प्रमाण पत्र</div><div class="sp-svc-sub">जन्म, मृत्यु, निवास ↗</div></div></div>
+      <div class="sp-card sp-card-svc"><span class="sp-svc-icon">📝</span><div><div class="sp-svc-name">शिकायत दर्ज करें</div><div class="sp-svc-sub">ऑनलाइन समाधान ↗</div></div></div>
+      <div class="sp-card sp-card-svc"><span class="sp-svc-icon">💰</span><div><div class="sp-svc-name">योजना लाभ</div><div class="sp-svc-sub">सरकारी स्कीम चेक ↗</div></div></div>
+      <div class="sp-card sp-card-svc"><span class="sp-svc-icon">🗺️</span><div><div class="sp-svc-name">भूमि रिकॉर्ड</div><div class="sp-svc-sub">खसरा, खतौनी ↗</div></div></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="sp-footer">
+    <div class="sp-footer-logo">🌾 सूर्यपुरा ग्राम विकास पोर्टल</div>
+    <div class="sp-footer-sub">सशक्त गाँव · समृद्ध भारत · Digital India</div>
+    <div class="sp-footer-links">
+      <a href="#">RTI</a><a href="#">पारदर्शिता</a><a href="#">गोपनीयता</a><a href="#">सहायता</a>
+    </div>
+    <div class="sp-footer-copy">© 2024 ग्राम पंचायत सूर्यपुरा · Fictional Demo</div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.sp-nav-links').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
